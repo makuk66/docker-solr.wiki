@@ -1,4 +1,3 @@
 Plan:
 
-- we should have separate Dockerfiles so we can maintain multiple versions. That will require version-specific instructions too. Done that, for at least the 4 and 5 branches, which appears to be common (see eg postgres). Supporting multiple old versions on a single branch is probably not worth the time. Older builds will still be in the registry if you want those, but you won't be able to get those old versions on newer parent images.
 - we should look at what it would take to become an official solr build for the registry. See [guidelines](https://docs.docker.com/docker-hub/official_repos/)
